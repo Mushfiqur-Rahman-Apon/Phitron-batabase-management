@@ -1,0 +1,8 @@
+CREATE TABLE Student (
+    Student_ID INT PRIMARY KEY,
+    Student_Name VARCHAR(50) NOT NULL,
+    Department VARCHAR(30),
+    Semester INT,
+    Phone VARCHAR(15),
+    Address VARCHAR(100)
+);

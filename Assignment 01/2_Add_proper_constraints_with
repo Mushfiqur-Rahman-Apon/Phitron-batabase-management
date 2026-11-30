@@ -1,0 +1,4 @@
+INSERT INTO Student
+(Student_ID, Student_Name, Department, Semester, Phone, Address)
+VALUES
+(101, 'Apon', 'Computer', 2, '01712345678', 'Jashore');
