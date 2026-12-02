@@ -1,0 +1,8 @@
+CREATE TABLE Employees (
+    Employee_Id INT PRIMARY KEY,
+    First_Name VARCHAR(50),
+    Last_Name VARCHAR(50),
+    Date_of_Birth DATE,
+    Department_Id INT,
+    Salary DECIMAL(10, 2)
+);

@@ -1,0 +1,10 @@
+WITH AverageSalary AS (
+    SELECT AVG(salary) AS avg_salary
+    FROM employees
+)
+SELECT first_name, last_name
+FROM employees
+WHERE salary > (
+    SELECT avg_salary
+    FROM AverageSalary
+);

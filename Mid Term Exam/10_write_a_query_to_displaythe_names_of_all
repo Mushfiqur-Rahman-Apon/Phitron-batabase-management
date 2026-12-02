@@ -1,0 +1,6 @@
+SELECT DISTINCT city
+FROM locations
+WHERE location_id IN (
+    SELECT location_id
+    FROM departments
+);
