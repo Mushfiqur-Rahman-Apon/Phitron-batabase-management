@@ -1,0 +1,30 @@
++----------------------+
+|      CUSTOMERS       |
++----------------------+
+| PK CustomerID        
+    CustomerName      
+    Email             
+    Phone             
+
+           |
+           | 1
+           |
+           | M
++----------------------+
+|        ORDERS        |
++----------------------+
+| PK OrderID           
+ FK CustomerID        
+    OrderDate         
+    TotalAmount       
+
+           |
+           | M
+           |
+           | M
++----------------------+
+       PRODUCTS       
+
+ PK ProductID         
+    ProductName       
+    Price             
